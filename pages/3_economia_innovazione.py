@@ -14,9 +14,9 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_ANDAMENTO_ECONOMIA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\economia\Economia (andamento dell_economia) .xlsx"
-PATH_IMPRESE_OCCUPAZIONE = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\economia\Economia (Imprese e Occupazione).xls.xlsx"
-PATH_SCAMBI_ESTERO = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\economia\Economia (scambi con l_estero).xlsx"
+PATH_ANDAMENTO_ECONOMIA = "data/economia/Economia (andamento dell_economia) .xlsx"
+PATH_IMPRESE_OCCUPAZIONE = "data/economia/Economia (Imprese e Occupazione).xls.xlsx"
+PATH_SCAMBI_ESTERO = "data/economia/Economia (scambi con l_estero).xlsx"
 
 st.set_page_config(
     page_title="Economia e innovazione — Rapporto Giorgio Rota",
