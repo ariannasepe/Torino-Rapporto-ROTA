@@ -8,7 +8,7 @@ st.markdown(SHARED_CSS, unsafe_allow_html=True)
 
 render_sidebar_nav(active_key="mappa")
 render_header(subtitle="Mappa interattiva", detail="Focus sugli 8 layers della dashboard")
-section_header("Mappa", "Mappa interattiva")
+section_header("Mappa")
 
 # --- Mappa Leaflet multilivello (8 layer tematici) ---
 # Il file caricato qui è la versione "embedded": i geojson sono già
