@@ -13,7 +13,7 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questo percorso con quello corretto sul tuo computer.
-PATH_CULTURA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\cultura\Cultura.xlsx"
+PATH_CULTURA = "data/cultura/Cultura.xlsx"
 
 st.set_page_config(
     page_title="Cultura — Rapporto Giorgio Rota",
