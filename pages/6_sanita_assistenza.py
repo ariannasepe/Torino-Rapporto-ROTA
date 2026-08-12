@@ -14,8 +14,8 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_SISTEMA_SANITARIO = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\sanita ed assistenza\Sanità (sistema sanitario).xlsx"
-PATH_ASSISTENZA_SOCIALE = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\sanita ed assistenza\Sanità (assistenza sociale).xls"
+PATH_SISTEMA_SANITARIO = "data/sanita ed assistenza/Sanità (sistema sanitario).xlsx"
+PATH_ASSISTENZA_SOCIALE = "data/sanita ed assistenza/Sanità (assistenza sociale).xls"
 
 st.set_page_config(
     page_title="Sanità ed assistenza — Rapporto Giorgio Rota",
