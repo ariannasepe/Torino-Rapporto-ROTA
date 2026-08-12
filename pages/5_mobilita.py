@@ -13,8 +13,8 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_TRAFFICO_URBANO = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\mobilita\Mobilità (traffico urbano).xlsx"
-PATH_TRASPORTO_PUBBLICO = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\mobilita\Mobilità (transporto pubblico).xlsx"
+PATH_TRAFFICO_URBANO = "data/mobilita/Mobilità (traffico urbano).xlsx"
+PATH_TRASPORTO_PUBBLICO = "data/mobilita/Mobilità (transporto pubblico).xlsx"
 
 st.set_page_config(
     page_title="Mobilità — Rapporto Giorgio Rota",
