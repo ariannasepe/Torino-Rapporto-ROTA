@@ -13,8 +13,8 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_ISTRUZIONE_PRIMARIA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\formazione\istruzione primaria e secondaria).xlsx"
-PATH_UNIVERSITA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\formazione\Formazione (università).xlsx"
+PATH_ISTRUZIONE_PRIMARIA = "data/formazione/istruzione primaria e secondaria).xlsx"
+PATH_UNIVERSITA = "data/formazione/Formazione (università).xlsx"
 
 st.set_page_config(
     page_title="Formazione — Rapporto Giorgio Rota",
