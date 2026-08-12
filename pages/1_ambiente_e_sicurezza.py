@@ -14,9 +14,9 @@ import streamlit as st
 from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_header, kpi_card, plotly_layout
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
-PATH_INDICATORI_AMBIENTALI = "data\ambiente e sicurezza\Ambiente (indicatori ambientali).xlsx"
-PATH_SICUREZZA = "data\ambiente e sicurezza\Sicurezza .xlsx"
-PATH_ENERGIA = "data\ambiente e sicurezza\Energie .xlsx"
+PATH_INDICATORI_AMBIENTALI = "data/ambiente e sicurezza/Ambiente (indicatori ambientali).xlsx"
+PATH_SICUREZZA = "data/ambiente e sicurezza/Sicurezza .xlsx"
+PATH_ENERGIA = "data/ambiente e sicurezza/Energie .xlsx"
 
 st.set_page_config(
     page_title="Ambiente e sicurezza — Rapporto Giorgio Rota",
