@@ -30,7 +30,7 @@ render_header(
 section_header("Area tematica 2 / 8", "Demografia")
 
 # ── Caricamento dati ─────────────────────────────────────────────────────────
-DATA_PATH = Path(r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\demografia\Demografia_.xlsx")
+DATA_PATH = data/demografia/Demografia_.xlsx")
 
 
 @st.cache_data
