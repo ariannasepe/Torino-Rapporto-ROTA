@@ -15,9 +15,9 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_INDICATORI_AMBIENTALI = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\ambiente e sicurezza\Ambiente (indicatori ambientali).xlsx"
-PATH_SICUREZZA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\ambiente e sicurezza\Sicurezza .xlsx"
-PATH_ENERGIA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\ambiente e sicurezza\Energie .xlsx"
+PATH_INDICATORI_AMBIENTALI = r"data\ambiente e sicurezza\Ambiente (indicatori ambientali).xlsx"
+PATH_SICUREZZA = r"data\ambiente e sicurezza\Sicurezza .xlsx"
+PATH_ENERGIA = r"data\ambiente e sicurezza\Energie .xlsx"
 
 st.set_page_config(
     page_title="Ambiente e sicurezza — Rapporto Giorgio Rota",
