@@ -13,8 +13,8 @@ from shared_rota import SHARED_CSS, render_header, render_sidebar_nav, section_h
 
 # ── Percorsi dataset ─────────────────────────────────────────────────────
 # Modifica questi percorsi con quelli corretti sul tuo computer.
-PATH_ATTIVITA_EDILIZIA = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\trasformazioni urbane\Trasformazioni Urbane (attività edilizia).xlsx"
-PATH_MERCATO_IMMOBILIARE = r"C:\Users\ary20\OneDrive\Desktop\SBL\Torino rapporto ROTA\data\trasformazioni urbane\Trasformazioni urbane (mercato immobiliare).xlsx"
+PATH_ATTIVITA_EDILIZIA = "data/trasformazioni urbane/Trasformazioni Urbane (attività edilizia).xlsx"
+PATH_MERCATO_IMMOBILIARE = "data/trasformazioni urbane/Trasformazioni urbane (mercato immobiliare).xlsx"
 
 st.set_page_config(
     page_title="Trasformazioni urbane — Rapporto Giorgio Rota",
